@@ -1,0 +1,129 @@
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+nav a:hover {
+    color: #f39c12;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+.hidden {
+    display: none;
+}
+
+.hero {
+    background-color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border: 1px solid #ddd;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #d35400;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.box-list {
+    display: flex;
+    gap: 15px;
+}
+
+.box {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    width: 33%;
+}
+
+.content {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+}
+
+.content img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 15px 0;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.info {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .box-list {
+        flex-direction: column;
+    }
+
+    .box {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
